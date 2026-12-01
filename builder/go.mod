@@ -1,6 +1,6 @@
 module github.com/macrat/blanktar/builder
 
-go 1.25.1
+go 1.26.0
 
 require (
 	github.com/alecthomas/chroma v0.10.0
@@ -10,10 +10,10 @@ require (
 	github.com/golang/freetype v0.0.0-20170609003504-e2365dfdc4a0
 	github.com/google/go-cmp v0.7.0
 	github.com/skip2/go-qrcode v0.0.0-20200617195104-da1b6568686e
-	github.com/tdewolff/minify/v2 v2.24.13
-	github.com/yuin/goldmark v1.8.2
-	golang.org/x/image v0.41.0
-	golang.org/x/net v0.55.0
+	github.com/tdewolff/minify/v2 v2.25.0
+	github.com/yuin/goldmark v1.8.7
+	golang.org/x/image v0.48.0
+	golang.org/x/net v0.63.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
@@ -26,7 +26,7 @@ require (
 	github.com/go-errors/errors v1.5.1 // indirect
 	github.com/go-xmlfmt/xmlfmt v1.1.3 // indirect
 	github.com/golang/geo v0.0.0-20230421003525-6adc56603217 // indirect
-	github.com/tdewolff/parse/v2 v2.8.12 // indirect
-	golang.org/x/sys v0.45.0 // indirect
+	github.com/tdewolff/parse/v2 v2.25.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 )
